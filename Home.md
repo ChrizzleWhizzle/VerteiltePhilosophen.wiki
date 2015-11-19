@@ -1,0 +1,15 @@
+# Aufbau
+- Philosoph stellt Anfragen an Tablemaster
+- Tablemaster verwaltet Tische und "Essen-Differenz"
+- Wenn ein Phil wiederbelebt wird, mit deutlich geringerer Anzahl an Essen -> müssen alle anderen erst einmal warten
+
+# Fragen
+- Bei einem Tisch mit einem Sitz -> wer hält Gabeln? (benachbarte Tische oder Tisch mit einz. Sitz)
+- wie speichern wir die Anzahl der Essen eines Phil ab, für den Fall eines Absturzes
+  - Phil fällt kurz vor ende aus -> alle anderen müssen warten -> P1: 2k Rest: 15k -> Wie viel hat P1 vorher gegessen??
+- Sitz/Gabel wieder freigeben wenn Phil ausfällt
+- Was ist wenn der Tablemaster ausfällt
+  - Pro Tisch einen Tablemaster?
+- Wie kann ein Thread gestoppt werden?
+  - Interrupt, Maschine ausmachen ("Strom ziehen")
+- Sitze an einen bestehenden Tisch hinzufügen?
