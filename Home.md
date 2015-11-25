@@ -1,3 +1,6 @@
+# Architektur
+![Architektur](https://cloud.githubusercontent.com/assets/15035163/11401781/7d0da85e-9394-11e5-945e-41766a9cfd5c.jpg)
+
 # Aufbau
 - Philosoph stellt Anfragen an Tablemaster
 - Tablemaster verwaltet Tische und "Essen-Differenz"
