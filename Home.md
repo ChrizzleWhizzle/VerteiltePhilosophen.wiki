@@ -11,6 +11,7 @@
 - wie speichern wir die Anzahl der Essen eines Phil ab, für den Fall eines Absturzes
   - Phil fällt kurz vor ende aus -> alle anderen müssen warten -> P1: 2k Rest: 15k -> Wie viel hat P1 vorher gegessen??
 - Sitz/Gabel wieder freigeben wenn Phil ausfällt
+- Pro Tisch ein Tablemaster oder ein zentraler Tablemaster?
 - Was ist wenn der Tablemaster ausfällt
   - Pro Tisch einen Tablemaster?
 - Wie kann ein Thread gestoppt werden?
