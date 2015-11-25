@@ -2,6 +2,7 @@
 - Philosoph stellt Anfragen an Tablemaster
 - Tablemaster verwaltet Tische und "Essen-Differenz"
 - Wenn ein Phil wiederbelebt wird, mit deutlich geringerer Anzahl an Essen -> müssen alle anderen erst einmal warten
+- Wenn erst im Nachhinein Philosophen hinzugefügt werden, müssen alle anderen warten
 
 # Fragen
 - Bei einem Tisch mit einem Sitz -> wer hält Gabeln? (benachbarte Tische oder Tisch mit einz. Sitz)
@@ -15,3 +16,4 @@
 - Wie kann ein Thread gestoppt werden?
   - Interrupt, Maschine ausmachen ("Strom ziehen")
 - Sitze an einen bestehenden Tisch hinzufügen?
+  - intern nur nur einen großen Tisch verwalten?
