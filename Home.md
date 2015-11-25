@@ -5,6 +5,8 @@
 
 # Fragen
 - Bei einem Tisch mit einem Sitz -> wer hält Gabeln? (benachbarte Tische oder Tisch mit einz. Sitz)
+  - Wenn ein Tisch mit einem Sitz besteht und ein weiterer wieder mit nur einem Sitz hinzugefügt wird
+    - Der Tisch welcher zuerst erzeugt wurde hält die Gabeln
 - wie speichern wir die Anzahl der Essen eines Phil ab, für den Fall eines Absturzes
   - Phil fällt kurz vor ende aus -> alle anderen müssen warten -> P1: 2k Rest: 15k -> Wie viel hat P1 vorher gegessen??
 - Sitz/Gabel wieder freigeben wenn Phil ausfällt
